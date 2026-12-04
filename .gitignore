@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.db
+*.sqlite3
+.ssh/
+id_rsa
+id_ed25519
